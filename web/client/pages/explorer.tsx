@@ -20,7 +20,8 @@ export function explorerPage(axis: Axis, description: string): PageModule {
     themeColor: "#0d0716",
     // `viewport-fit=cover` so the backdrop reaches under the notch and `env(safe-area-inset-*)`
     // reports the insets the header and the panel pad themselves with.
-    viewport: "width=device-width, initial-scale=1, viewport-fit=cover",
+    viewport:
+      "width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content",
     default: function ExplorerPage(_handle: Handle) {
       return () => <Explorer axis={axis} />;
     },
